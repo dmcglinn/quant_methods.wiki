@@ -1,6 +1,7 @@
 Welcome to the quant_methods wiki!
 
 #Useful links:
+* http://stat545-ubc.github.io/index.html
 ##Learning Git
 * https://twitter.com/jaytlennon/status/545274660003528704
 * http://www.software-carpentry.org/v5/novice/git/index.html
