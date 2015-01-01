@@ -3,6 +3,7 @@ Welcome to the quant_methods wiki!
 #Useful links:
 
 * http://stat545-ubc.github.io/index.html
+* http://swirlstats.com/students.html
 
 ## R style guide
 * http://adv-r.had.co.nz/Style.html
