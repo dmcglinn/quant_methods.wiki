@@ -4,6 +4,9 @@ Welcome to the quant_methods wiki!
 
 * http://stat545-ubc.github.io/index.html
 
+## R style guide
+* http://adv-r.had.co.nz/Style.html
+
 ##Learning Git
 * https://twitter.com/jaytlennon/status/545274660003528704
 * http://www.software-carpentry.org/v5/novice/git/index.html
